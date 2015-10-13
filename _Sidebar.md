@@ -5,3 +5,7 @@
 [OSX build instructions](OSX-build-instructions)
 
 [Ubuntu build instructions](Ubuntu-build-instructions)
+
+**Old information**
+
+[Coding standard](Coding-standard)
