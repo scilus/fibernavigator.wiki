@@ -7,3 +7,7 @@ Here are links to sections of the wiki deemed less relevant at the moment. The i
 [Development decisions](Development-decisions)
 
 [Geometry shader usage](Geometry-shader-usage)
+
+[Current contributors](Current-contributors)
+
+[Past contributors](Past-contributors)
