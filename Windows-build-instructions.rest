@@ -15,22 +15,13 @@ GLEW
 
 #. Download GLEW_.
 
-- With CMake prior to 2.8.6:
-  
-  #. Unzip the file to a common location.
-  #. The structure that is currently unzipped is not the one that is expected by the Fibernavigator cmake project, so you will need to move files around.
-  #. Under your root Glew directory, you should have the .dll and the .lib files. Move the .dll files from the bin subdirectory to the root Glew directory. Move the .lib files from the lib subdirectory to the root Glew directory.
-  #. The header (.h) files should be in a "GL" subfolder located directly beneath the Glew root directory. Move the folder "GL", which is currently under "include", to the Glew root directory.
-  #. Create an environment variable called "GLEWDIR" pointing to your root GLEW installation directory.
-  #. Add the complete Glew path(%GLEWDIR%;%GLEWDIR%\GL;) to the environment variable named "Path".
-
 - With CMake 2.8.6 and later
   
   #. The GLEW directory structure doesn't need remodeling, and there is no environment variable to set. Just unzip the file to a common location. You will need to configure it once running CMake.
 
 Configure and build wxWidgets
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-#. Download `wxWidgets ver. 2.8.12`_. 
+#. Download `wxWidgets ver. 3.0.2`_. 
 #. Unzip it to a common location.
 #. Go to your root wxWidgets directory and open the file "setup.h" located in folder : /include/wx/msw/
 #. Find the preprocessor definition "USE_GLCANVAS". It should be set to 0 by default. Set it to 1 to enable OpenGL support in wxWidgets.
@@ -45,7 +36,6 @@ Configure and build the Fibernavigator
 
 - Clone the source repo (see the `Code page`_).
 - Generate the Visual Studio solution using CMake. The source directory should be set to the "src" subdirectory of your code, and the build directory should be set to a "build" subdirectory that you created in your cloned repo.
-- If you use CMake prior to 2.8.6, everything should be detected automatically. 
 - If you run CMake 2.8.6 or later, you will need to correct the value of the 3 following variables:
 
   + **GLEW_DLL_FOUND** should point to the "glew32.dll" file in the "bin" subdirectory of the GLEW directory.
@@ -58,5 +48,5 @@ Configure and build the Fibernavigator
 
 .. _CMake: http://www.cmake.org/cmake/resources/software.html
 .. _GLEW: http://sourceforge.net/projects/glew/files/glew/1.6.0/glew-1.6.0-win32.zip/download
-.. _wxWidgets ver. 2.8.12 : http://prdownloads.sourceforge.net/wxwindows/wxMSW-2.8.12.zip
+.. _wxWidgets ver. 3.0.2 : http://sourceforge.net/projects/wxwindows/files/3.0.2/wxWidgets-3.0.2.zip/download
 .. _Code page: https://github.com/scilus/fibernavigator
