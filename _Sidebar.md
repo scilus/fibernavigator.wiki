@@ -6,6 +6,4 @@
 
 [Ubuntu build instructions](Ubuntu-build-instructions)
 
-**Old information**
-
-[Coding standard](Coding-standard)
+[Old information](Old-wiki-information)
