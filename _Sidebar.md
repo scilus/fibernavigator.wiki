@@ -1,4 +1,4 @@
-![](http://chamberm.github.io/images/tdi.png)
+[![](http://chamberm.github.io/images/tdi.png)](Home)
 
 [Video tutorials](Video-tutorials)
 
