@@ -1,5 +1,7 @@
 [![](http://chamberm.github.io/images/tdi.png)](Home)
 
+[Home](Home)
+
 [Video tutorials](Video-tutorials)
 
 ---
