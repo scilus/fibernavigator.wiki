@@ -4,7 +4,7 @@
 You can find some information on how to use the Fibernavigator.
 
 ### Tutorials
-By going to the [tutorials](Video-tutorials) page, you will have access to multiple video tutorials explaining various features of the tool.
+By going to the [tutorials](Tutorials) page, you will have access to multiple video tutorials explaining various features of the tool.
 
 ### Getting the FiberNavigator
 Prebuilt releases are available for OSX and Windows systems in the [Releases](https://github.com/scilus/fibernavigator/releases) page. We highly recommend using those instead of building your own version.
