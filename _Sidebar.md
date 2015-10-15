@@ -2,7 +2,7 @@
 
 [Home](Home)
 
-[Video tutorials](Video-tutorials)
+[Tutorials](Tutorials)
 
 ---
 
