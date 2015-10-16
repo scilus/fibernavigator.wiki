@@ -1,4 +1,6 @@
-Use these instructions to build the Fibernavigator on OSX (10.6 and later).
+Use these instructions to build the Fibernavigator on OSX (10.6 and later). 
+
+**NOTE**: we always recommend using the prebuilt versions available on the Releases_ page. Use those instructions if prebuilt versions do not work for you or if you want to develop new features.
 
 CMake
 -----
@@ -17,6 +19,12 @@ You will need to install MacPorts to install and correctly compile glew. Once Ma
   sudo port install glew +universal
 
 Here, the "+universal" part is important if you want to compile both 32- and 64-bits builds. With the current situation of the Fibernavigator (which can only be compiled in 32 bits), the dual structure of glew is needed.
+
+Compiling wxWidgets 3.x for OSX
+-------------------------------
+
+__This__ __has__ __been__ __tested__ __on__ __OSX__ __10.9,__ __and__ __should__ __work__ __on__ __newer__ __versions.__
+
 
 Configuring, compiling and using the Fibernavigator on a OSX 10.6 (or later) machine
 ------------------------------------------------------------------------------------
@@ -121,3 +129,4 @@ With the wxWidgets librairies built, we can now configure and build the Fibernav
 .. _wxMac: http://prdownloads.sourceforge.net/wxwindows/wxMac-2.8.12.tar.gz
 .. _Code page: https://github.com/scilus/fibernavigator
 .. _SDK file: https://dl.dropboxusercontent.com/u/53085014/utils/MacOSX10.6.sdk.tar.gz
+.. _Releases: https://github.com/scilus/fibernavigator/releases/
