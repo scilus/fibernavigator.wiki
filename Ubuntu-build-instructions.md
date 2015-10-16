@@ -34,7 +34,7 @@ Building the Fibernavigator
 - Go to the build directory.
 - Do ``ccmake ../src``
 - Press ``c`` for configuration.
-- You may need to set the path to wx-config in wxWidgets_CONFIG_EXECUTABLE. It will be in the lib subdirectory of the wxWidgets build directory.
+- You may need to set the path to wx-config in wxWidgets_CONFIG_EXECUTABLE. When installed through synaptic, it will be in ``/usr/bin/wx-config``. If compiled by the user, it will be in the directory where you built wxWidgets (normally called something like "build", and will be called ``wx-config``. You need to set the full path to ``wx-config`` as the value of this field.
 - Type ``make`` to build the application.
 
 -------------
