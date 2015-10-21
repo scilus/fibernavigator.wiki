@@ -1,7 +1,6 @@
-Various tutorials and demonstration videos are available.
-
 New: Real-time tractography and rs-fMRI tutorials: http://chamberm.github.io/fibernavigator_single.html
 
+Video tutorials (warning: based on an earlier version of the Fibernavigator, so GUI might have changed a little)
 - Intuitive `3D navigation`_
 - Fusion of scalar volumes (T1, FA, etc.), `mesh creation and interaction`_
 - Interactive 3D visualization of tensor `glyphs, ODFs and maxima`_ (warning: starts with sound)
