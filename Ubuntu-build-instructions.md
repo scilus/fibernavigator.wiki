@@ -7,36 +7,57 @@ Make sure to have a compiler installed:
 
     sudo apt-get install -y g++ build-essential
 
-Install the Gtk and OpenGL related dependencies:
+To build the Fibernavigator, you will need to install CMake. We recommend installing version 3, since it is the current one. Please check if it is already available in your package manager. If it is not the case, such as for  Ubuntu 14.04, you can get it by doing the following:
 
-    sudo apt-get install libgtk2.0-dev libglew1.6-dev freeglut3-dev
+    sudo add-apt-repository ppa:george-edison55/cmake-3.x
+    sudo apt-get update
+    sudo apt-get install cmake cmake-qt-gui
 
-Install the zlib dependency:
+If it already was available in your package manager, simply call:
 
-    sudo apt-get install  zlib1g-dev
+    sudo apt-get install cmake cmake-qt-gui
 
-Install Cmake to generate solutions:
+Install the required dependencies (**NOTE**: on Ubuntu 12.04, wxgtk3.0 is not directly available, see bottom of page for more information on the subject):
 
-    sudo apt-get install cmake cmake-curses-gui
+    sudo apt-get install libgtk3-dev libglew-dev freeglut3-dev zlib1g-dev libwxgtk3.0-dev
 
-Note: On Ubuntu 12.04, wxWidgets 3 is not directly available in synaptic. It needs to be compiled by hand:
+On a recent installation of Ubuntu 14.04, the following versions of the library should be installed:
+* libgkt3-dev: 3.10.8
+* libglew-dev: 1.10.0-3
+* freeglut3: 2.8.1-1
+* libwxgtk3.0-dev: 3.0.0-2
+
+Having more recent versions (for example, if installing on a newer version of Ubuntu) should not cause any major problem.
+
+Building the Fibernavigator
+---------------------------
+
+- Get the source code (normally, by cloning the code from this repository, or getting an archive of the code from the main page). 
+- In the main directory, create a ``build`` directory at the same level as the ``src`` directory.
+- Start the CMake GUI (``cmake-gui`` from the command line, or directly from the launcher)
+- In the ``Source`` field, insert the path to the ``src`` directory of the Fibernavigator.
+- In the ``Where to build the binaries`` field, insert the path to the ``build`` directory of the Fibernavigator.
+- Click on ``Configure``.
+- Make sure that no error is shown.
+- If you have an error with the missing wx-config, you need to set the path to wx-config in wxWidgets_CONFIG_EXECUTABLE. If installed through synaptic, it should be in ``/usr/bin/wx-config``. If compiled by the user, see the instructions at the bottom of the page.
+- Set the CMAKE_BUILD_TYPE variable to "Release" (without quotation marks). If this variable is not visible, toggle the "Advanced" mode.
+- Click on ``Configure``again.
+- Click on ``Generate`` to generate the build files.
+- Close the CMake GUI.
+- Go to a command line terminal, go inside the Fibernavigator ``build`` directory.
+- Type ``make`` to build the application.
+
+If the build succeeds, your compiled Fibernavigator should be in the bin subdirectory.
+
+
+Getting wxWidgets 3.0 on Ubuntu 12.04:
+--------------------------------------
+
+You will need to be compile wxWidgets 3.0 by hand:
 
 - Download the source code: https://sourceforge.net/projects/wxwindows/files/3.0.2/wxWidgets-3.0.2.tar.bz2
 - Unarchive to the directory of your choice.
 - Configure the solution using ``./configure --with-opengl``
 - Build wxWidgets with ``make``
 
-Building the Fibernavigator
----------------------------
-
-- Checkout the source code.
-- Create a build directory at the same level as the source directory.
-- Go to the build directory.
-- Do ``ccmake ../src``
-- Press ``c`` for configuration.
-- You may need to set the path to wx-config in wxWidgets_CONFIG_EXECUTABLE. When installed through synaptic, it will be in ``/usr/bin/wx-config``. If compiled by the user, it will be in the directory where you built wxWidgets (normally called something like "build", and will be called ``wx-config``. You need to set the full path to ``wx-config`` as the value of this field.
-- Type ``make`` to build the application.
-
--------------
-
-If the build succeeds, your compiled Fibernavigator should be in the bin subdirectory.
+You will then need to specify the full path to this directory/build/wx-config to the CMake used for the Fibernavigator.
