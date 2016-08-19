@@ -22,7 +22,7 @@ Install the required dependencies (**NOTE**: on Ubuntu 12.04, wxgtk3.0 is not di
     sudo apt-get install libgtk3-dev libglew-dev freeglut3-dev zlib1g-dev libwxgtk3.0-dev
 
 On a recent installation of Ubuntu 14.04, the following versions of the library should be installed:
-* libgkt3-dev: 3.10.8
+* libgtk3-dev: 3.10.8
 * libglew-dev: 1.10.0-3
 * freeglut3: 2.8.1-1
 * libwxgtk3.0-dev: 3.0.0-2
