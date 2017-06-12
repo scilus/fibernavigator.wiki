@@ -49,6 +49,22 @@ Building the Fibernavigator
 
 If the build succeeds, your compiled Fibernavigator should be in the bin subdirectory.
 
+In case wxwidget raises an error such as
+~~~bash
+error: #error This file requires compiler and library support for the ISO C++ 2011 standard. 
+This support is currently experimental, and must be enabled with the -std=c++11 or -std=gnu++11 compiler options.
+~~~
+
+Simply edit the file src/CMakeLists.txt and change, in the Unix section, the
+~~~
+set(CMAKE_CXX_STANDARD 98)
+~~~
+line to
+~~~
+set(CMAKE_CXX_STANDARD 11)
+~~~
+And regenerate the cmake cache.
+
 
 Getting wxWidgets 3.0 on Ubuntu 12.04:
 --------------------------------------
