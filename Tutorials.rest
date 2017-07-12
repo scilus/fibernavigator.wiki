@@ -1,6 +1,8 @@
-New: Real-time tractography of the optic radiation using HCP data: https://www.youtube.com/watch?v=UDFpvyrXNyA
+NEW: Updated Live demo using the tractography tools: https://youtu.be/A3KCekqPTok
 
-New: Real-time tractography and rs-fMRI tutorials: http://chamberm.github.io/fibernavigator_single.html
+Real-time tractography of the optic radiation using HCP data: https://www.youtube.com/watch?v=UDFpvyrXNyA
+
+Real-time tractography and rs-fMRI tutorials: http://chamberm.github.io/fibernavigator_single.html
 
 Video tutorials (warning: based on an earlier version of the Fibernavigator, so GUI might have changed a little)
 
